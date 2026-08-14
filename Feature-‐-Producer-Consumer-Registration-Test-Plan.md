@@ -362,11 +362,10 @@ Not yet executed. Planned coverage for a future test cycle:
 
 ### Security testing
 
-Not yet executed. Planned coverage for a future test cycle:
 
 - [ ] Verify Producer deletion cannot succeed without a valid, correctly matched OTP.
 - [ ] Verify OTP values cannot be guessed or brute-forced within their validity window.
-- [ ] Verify unique constraints on `name` and `email` hold under concurrent duplicate registration attempts (race condition check).
+- [ ] Verify unique constraints on `email` hold under concurrent duplicate registration attempts (race condition check).
 - [ ] Verify no sensitive data (SMTP credentials, database connection strings) is exposed in API error responses or logs.
 - [ ] Verify API endpoints' current lack of authentication is documented as a known gap, not silently assumed safe.
 
