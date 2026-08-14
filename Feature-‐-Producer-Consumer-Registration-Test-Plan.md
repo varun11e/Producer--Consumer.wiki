@@ -95,7 +95,7 @@
 
 ### Producer Registration
 
-- [x] Register Producer with valid details.
+- [ ] Register Producer with valid details.
 - [ ] Receive OTP through email.
 - [ ] Verify OTP.
 - [ ] Producer becomes active.
