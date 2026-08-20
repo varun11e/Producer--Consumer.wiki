@@ -447,6 +447,11 @@ RabbitMQ queue activity and message rates observed during Producer–Consumer ex
 
 <img width="782" height="564" alt="Screenshot 2026-08-20 153023" src="https://github.com/user-attachments/assets/c89988a3-4a2b-4c6d-ae36-3b76d964a74a" />
 
+**Graph explanation:**
+
+The top graph shows the number of messages waiting in the queue over the last minute — it rises steadily from 0 to ~25, indicating the Producer is publishing messages faster than the Consumer is able to pick them up during this window, causing a backlog to build up.
+
+The bottom graph shows message rates: the red line is the publish rate (Producer), the yellow line is the deliver/get rate (Consumer). The Producer's rate briefly spikes to ~2/s before settling; the Consumer's rate fluctuates between 0–2/s. Since the Producer's average rate slightly exceeds the Consumer's average rate over this window, the queue depth (top graph) grows rather than staying flat — this is expected behavior given the Consumer's configured processing delay.
 
 ### Consumer Completion State
 
