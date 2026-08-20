@@ -445,7 +445,8 @@ Producer publishes labeled messages and Consumer successfully consumes the corre
 
 RabbitMQ queue activity and message rates observed during Producer–Consumer execution.
 
-<img width="507" height="454" alt="image" src="https://github.com/user-attachments/assets/d04f085f-fc51-4b16-87c9-0ca6a20467ff" />
+<img width="782" height="564" alt="Screenshot 2026-08-20 153023" src="https://github.com/user-attachments/assets/c89988a3-4a2b-4c6d-ae36-3b76d964a74a" />
+
 
 ### Consumer Completion State
 
@@ -460,4 +461,3 @@ MongoDB confirms that the Consumer consumed the required quantity and was marked
 - No centralized exception handling was previously implemented — **now addressed** via a global `@RestControllerAdvice` exception handler returning clean, generic error messages instead of raw stack traces.
 - API endpoints currently do not have authentication/authorization.
 - OTP delivery depends on Gmail SMTP availability; failed delivery is not currently surfaced to the user as a distinct failure from successful registration.
-- RabbitMQ and MongoDB are hard dependencies for the application; MongoDB unavailability at startup no longer crashes the application entirely (StartupRecovery failures are now caught and logged, allowing the app to start without reviving old records).
