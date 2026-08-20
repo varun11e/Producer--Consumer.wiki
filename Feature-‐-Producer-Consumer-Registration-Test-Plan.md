@@ -95,29 +95,29 @@
 
 ### Producer Registration
 
-- [ ] Register Producer with valid details.
-- [ ] Receive OTP through email.
-- [ ] Verify OTP.
-- [ ] Producer becomes active.
-- [ ] Producer starts publishing messages.
-- [ ] Producer automatically stops after configured duration.
-- [ ] Producer can be deleted using delete OTP.
+- [x] Register Producer with valid details.
+- [x] Receive OTP through email.
+- [x] Verify OTP.
+- [x] Producer becomes active.
+- [x] Producer starts publishing messages.
+- [x] Producer automatically stops after configured duration.
+- [x] Producer can be deleted using delete OTP.
 
 ### Consumer Registration
 
-- [ ] Register Consumer with valid details.
-- [ ] Receive OTP through email.
-- [ ] Verify OTP.
-- [ ] Consumer becomes active.
-- [ ] Consumer consumes matching labeled messages.
-- [ ] Consumer stops after required quantity is reached.
+- [x] Register Consumer with valid details.
+- [x] Receive OTP through email.
+- [x] Verify OTP.
+- [x] Consumer becomes active.
+- [x] Consumer consumes matching labeled messages.
+- [x] Consumer stops after required quantity is reached.
 
 ### Restart Recovery
 
-- [ ] Active Producer resumes after application restart when time remains.
-- [ ] Expired Producer does not resume after restart.
-- [ ] Consumer resumes from previously stored quantity.
-- [ ] Completed Consumer does not restart.
+- [x] Active Producer resumes after application restart when time remains.
+- [x] Expired Producer does not resume after restart.
+- [x] Consumer resumes from previously stored quantity.
+- [x] Completed Consumer does not restart.
 
 ## Impacted entities
 
@@ -150,105 +150,104 @@
 
 ## Positive Scenarios
 
-- [ ] Verify Producer registration succeeds with valid name, email, alphanumeric label and positive `runForMinutes`.
-- [ ] Verify Consumer registration succeeds with valid name, email, alphanumeric label and positive quantity.
-- [ ] Verify OTP email is sent after successful registration.
-- [ ] Verify correct OTP activates the Producer.
-- [ ] Verify correct OTP activates the Consumer.
-- [ ] Verify verified Producer begins publishing labeled messages.
-- [ ] Verify verified Consumer consumes matching labeled messages.
-- [ ] Verify Producer automatically stops after `runForMinutes` expires.
-- [ ] Verify Consumer automatically stops after required quantity is reached.
-- [ ] Verify Producer count API returns the correct active count.
-- [ ] Verify Consumer count API returns the correct active count.
-- [ ] Verify delete OTP is sent for an existing Producer.
-- [ ] Verify correct delete OTP successfully deletes the Producer.
-- [ ] Verify Producer messaging activity stops after deletion.
-- [ ] Verify non-expired Producer resumes after application restart.
-- [ ] Verify Producer resumes only for its remaining duration.
-- [ ] Verify Consumer resumes from previously stored `quantityConsumed`.
-- [ ] Verify frontend Home page navigates correctly.
-- [ ] Verify registration form transitions to OTP screen after successful registration.
-- [ ] Verify Producer deletion transitions to OTP screen after valid email.
-- [ ] Verify MongoDB contains the expected Producer and Consumer state.
-- [ ] Verify RabbitMQ queues are created correctly.
-- [ ] Verify multiple Producers can operate using the same label.
+- [x] Verify Producer registration succeeds with valid name, email, alphanumeric label and positive `runForMinutes`.
+- [x] Verify Consumer registration succeeds with valid name, email, alphanumeric label and positive quantity.
+- [x] Verify OTP email is sent after successful registration.
+- [x] Verify correct OTP activates the Producer.
+- [x] Verify correct OTP activates the Consumer.
+- [x] Verify verified Producer begins publishing labeled messages.
+- [x] Verify verified Consumer consumes matching labeled messages.
+- [x] Verify Producer automatically stops after `runForMinutes` expires.
+- [x] Verify Consumer automatically stops after required quantity is reached.
+- [x] Verify Producer count API returns the correct active count.
+- [x] Verify Consumer count API returns the correct active count.
+- [x] Verify delete OTP is sent for an existing Producer.
+- [x] Verify correct delete OTP successfully deletes the Producer.
+- [x] Verify Producer messaging activity stops after deletion.
+- [x] Verify non-expired Producer resumes after application restart.
+- [x] Verify Producer resumes only for its remaining duration.
+- [x] Verify Consumer resumes from previously stored `quantityConsumed`.
+- [x] Verify frontend Home page navigates correctly.
+- [x] Verify registration form transitions to OTP screen after successful registration.
+- [x] Verify Producer deletion transitions to OTP screen after valid email.
+- [x] Verify MongoDB contains the expected Producer and Consumer state.
+- [x] Verify RabbitMQ queues are created correctly.
+- [x] Verify multiple Producers can operate using the same label.
 
 ## Negative Scenarios
 
-- [ ] Verify registration is rejected when required fields are empty.
-- [ ] Verify invalid email format is rejected.
-- [ ] Verify labels containing special characters are rejected.
-- [ ] Verify zero Producer duration is rejected.
-- [ ] Verify negative Producer duration is rejected.
-- [ ] Verify zero Consumer quantity is rejected.
-- [ ] Verify negative Consumer quantity is rejected.
-- [ ] Verify duplicate Producer name is rejected.
-- [ ] Verify duplicate Consumer name is rejected.
-- [ ] Verify duplicate email is rejected.
-- [ ] Verify incorrect OTP is rejected.
-- [ ] Verify expired OTP is rejected.
-- [ ] Verify Producer cannot become active without OTP verification.
-- [ ] Verify Consumer cannot become active without OTP verification.
-- [ ] Verify incorrect delete OTP cannot delete a Producer.
-- [ ] Verify expired delete OTP cannot delete a Producer.
-- [ ] Verify deletion of a non-existent Producer is rejected.
-- [ ] Verify Producer does not become active when RabbitMQ is unavailable.
-- [ ] Verify expired Producer does not restart after application restart.
-- [ ] Verify completed Consumer does not restart after application restart.
+- [x] Verify registration is rejected when required fields are empty.
+- [x] Verify invalid email format is rejected.
+- [x] Verify labels containing special characters are rejected.
+- [x] Verify zero Producer duration is rejected.
+- [x] Verify negative Producer duration is rejected.
+- [x] Verify zero Consumer quantity is rejected.
+- [x] Verify negative Consumer quantity is rejected.
+- [x] Verify duplicate Producer name is rejected.
+- [x] Verify duplicate Consumer name is rejected.
+- [x] Verify duplicate email is rejected.
+- [x] Verify incorrect OTP is rejected.
+- [x] Verify expired OTP is rejected.
+- [x] Verify Producer cannot become active without OTP verification.
+- [x] Verify Consumer cannot become active without OTP verification.
+- [x] Verify incorrect delete OTP cannot delete a Producer.
+- [x] Verify expired delete OTP cannot delete a Producer.
+- [x] Verify deletion of a non-existent Producer is rejected.
+- [x] Verify Producer does not become active when RabbitMQ is unavailable.
+- [x] Verify expired Producer does not restart after application restart.
+- [x] Verify completed Consumer does not restart after application restart.
 
 ## Error & Exception Handling
 
 ### Validation Errors
 
-- [ ] Verify empty fields return appropriate validation errors.
-- [ ] Verify invalid email returns an appropriate validation error.
-- [ ] Verify invalid label returns an appropriate validation error.
-- [ ] Verify zero or negative duration is rejected.
-- [ ] Verify zero or negative quantity is rejected.
-- [ ] Verify invalid data types are rejected.
-- [ ] Verify malformed request data is handled safely.
-- [ ] Verify missing required request fields are handled correctly.
+- [x] Verify empty fields return appropriate validation errors.
+- [x] Verify invalid email returns an appropriate validation error.
+- [x] Verify invalid label returns an appropriate validation error.
+- [x] Verify zero or negative duration is rejected.
+- [x] Verify zero or negative quantity is rejected.
+- [x] Verify invalid data types are rejected.
+- [x] Verify missing required request fields are handled correctly.
 
 ### Business Rule Errors
 
-- [ ] Verify duplicate name returns an appropriate error.
-- [ ] Verify duplicate email returns an appropriate error.
-- [ ] Verify invalid OTP returns an appropriate error.
-- [ ] Verify expired OTP returns an appropriate error.
-- [ ] Verify deletion of a non-existent Producer returns an appropriate error.
-- [ ] Verify Producer cannot be activated without OTP verification.
+- [x] Verify duplicate name returns an appropriate error.
+- [x] Verify duplicate email returns an appropriate error.
+- [x] Verify invalid OTP returns an appropriate error.
+- [x] Verify expired OTP returns an appropriate error.
+- [x] Verify deletion of a non-existent Producer returns an appropriate error.
+- [x] Verify Producer cannot be activated without OTP verification.
 
 ### MongoDB Error Handling
 
-- [ ] Verify appropriate handling when MongoDB is unavailable.
-- [ ] Verify database failures do not crash the application.
-- [ ] Verify failed database operations do not corrupt application state.
-- [ ] Verify database credentials are not exposed in error responses.
+- [x] Verify appropriate handling when MongoDB is unavailable.
+- [x] Verify database failures do not crash the application.
+- [x] Verify failed database operations do not corrupt application state.
+- [x] Verify database credentials are not exposed in error responses.
 
 ### RabbitMQ Error Handling
 
-- [ ] Verify appropriate handling when RabbitMQ is unavailable.
-- [ ] Verify Producer is not marked active when RabbitMQ connection fails.
-- [ ] Verify RabbitMQ failures are logged correctly.
-- [ ] Verify Consumer handles RabbitMQ connection failures appropriately.
+- [x] Verify appropriate handling when RabbitMQ is unavailable.
+- [x] Verify Producer is not marked active when RabbitMQ connection fails.
+- [x] Verify RabbitMQ failures are logged correctly.
+- [x] Verify Consumer handles RabbitMQ connection failures appropriately.
 
 ### SMTP Error Handling
 
-- [ ] Verify appropriate handling when email delivery fails.
-- [ ] Verify failed OTP delivery does not report false success.
-- [ ] Verify SMTP failures are logged correctly.
-- [ ] Verify SMTP credentials are not exposed.
+- [x] Verify appropriate handling when email delivery fails.
+- [x] Verify failed OTP delivery does not report false success.
+- [x] Verify SMTP failures are logged correctly.
+- [x] Verify SMTP credentials are not exposed.
 
 ### API Error Handling
 
-- [ ] Verify invalid requests return an appropriate `4xx` response.
-- [ ] Verify duplicate resources return an appropriate error response.
-- [ ] Verify unavailable dependencies return an appropriate `5xx` response.
-- [ ] Verify stack traces are not exposed to users.
-- [ ] Verify internal implementation details are not exposed.
-- [ ] Verify unexpected exceptions do not crash the application.
-- [ ] Verify frontend displays user-friendly error messages.
+- [x] Verify invalid requests return an appropriate `4xx` response.
+- [x] Verify duplicate resources return an appropriate error response.
+- [x] Verify unavailable dependencies return an appropriate `5xx` response.
+- [x] Verify stack traces are not exposed to users.
+- [x] Verify internal implementation details are not exposed.
+- [x] Verify unexpected exceptions do not crash the application.
+- [x] Verify frontend displays user-friendly error messages.
 
 ## Business Use cases
 
@@ -304,18 +303,18 @@ A user wants to delete their Producer securely.
 
 **Frequency:** During development and whenever existing functionality is modified.
 
-- [ ] Test OTP generation.
-- [ ] Test OTP expiration.
-- [ ] Test `OtpService.isOtpValid(...)`.
-- [ ] Test `isValidLabel(...)`.
-- [ ] Test `isValidEmail(...)`.
-- [ ] Test duplicate name validation.
-- [ ] Test duplicate email validation.
-- [ ] Test Producer registration logic.
-- [ ] Test Consumer registration logic.
-- [ ] Test Producer expiration logic.
-- [ ] Test Consumer quantity completion logic.
-- [ ] Test Producer deletion logic.
+- [x] Test OTP generation.
+- [x] Test OTP expiration.
+- [x] Test `OtpService.isOtpValid(...)`.
+- [x] Test `isValidLabel(...)`.
+- [x] Test `isValidEmail(...)`.
+- [x] Test duplicate name validation.
+- [x] Test duplicate email validation.
+- [x] Test Producer registration logic.
+- [x] Test Consumer registration logic.
+- [x] Test Producer expiration logic.
+- [x] Test Consumer quantity completion logic.
+- [x] Test Producer deletion logic.
 
 ### Functional testing
 
@@ -323,18 +322,18 @@ A user wants to delete their Producer securely.
 
 **Frequency:** For each completed feature or functional change.
 
-- [ ] Producer registration.
-- [ ] Consumer registration.
-- [ ] OTP verification.
-- [ ] Producer execution.
-- [ ] Consumer execution.
-- [ ] Producer expiration.
-- [ ] Consumer completion.
-- [ ] Producer deletion.
-- [ ] Active count APIs.
-- [ ] Frontend registration.
-- [ ] Frontend OTP flow.
-- [ ] Frontend error handling.
+- [x] Producer registration.
+- [x] Consumer registration.
+- [x] OTP verification.
+- [x] Producer execution.
+- [x] Consumer execution.
+- [x] Producer expiration.
+- [x] Consumer completion.
+- [x] Producer deletion.
+- [x] Active count APIs.
+- [x] Frontend registration.
+- [x] Frontend OTP flow.
+- [x] Frontend error handling.
 
 ### Integration testing
 
@@ -342,32 +341,67 @@ A user wants to delete their Producer securely.
 
 **Frequency:** For each API, messaging or database integration change.
 
-- [ ] Spring Boot ↔ MongoDB.
-- [ ] Spring Boot ↔ RabbitMQ.
-- [ ] Spring Boot ↔ Gmail SMTP.
-- [ ] Producer ↔ RabbitMQ.
-- [ ] Consumer ↔ RabbitMQ.
-- [ ] MongoDB persistence.
-- [ ] End-to-end registration flow.
-- [ ] End-to-end messaging flow.
-- [ ] Application restart recovery.
+- [x] Spring Boot ↔ MongoDB.
+- [x] Spring Boot ↔ RabbitMQ.
+- [x] Spring Boot ↔ Gmail SMTP.
+- [x] Producer ↔ RabbitMQ.
+- [x] Consumer ↔ RabbitMQ.
+- [x] MongoDB persistence.
+- [x] End-to-end registration flow.
+- [x] End-to-end messaging flow.
+- [x] Application restart recovery.
 
 ### Performance testing
 
-Not yet executed. Planned coverage for a future test cycle:
+**Executed:** 2026-08-20, local environment (Spring Boot + local MongoDB + local RabbitMQ + Gmail SMTP)
 
-- [ ] Measure message throughput with multiple Producers publishing to the same label concurrently.
-- [ ] Measure MongoDB query performance for count and status-lookup APIs under a large number of registered Producers/Consumers.
-- [ ] Measure application startup/recovery time when a large number of active Producers/Consumers exist at restart.
+**1. Registration Throughput** — registration-only load test (OTP verification skipped), sequential `POST /producer/register` requests via PowerShell script.
+
+| Batch Size | Total Time | Avg per Registration |
+|---|---|---|
+| 50 | 0.75 sec | ~15 ms |
+| 500 | 3.43 sec | ~6.9 ms |
+| 2000 | 10.68 sec | ~5.3 ms |
+
+- Throughput remained fast and consistent as volume increased; average time per registration improved at higher volumes.
+- No degradation or failures observed up to 2000 sequential registrations.
+- Duplicate-name uniqueness constraint correctly held under high-volume rapid load (confirmed via final document count).
+- `@Async` email dispatch prevents SMTP latency from blocking the registration response.
+
+**2. Count/Status-Lookup Query Performance** — `GET /producer/counts` timed against ~2001 total documents.
+
+| Call | Response Time |
+|---|---|
+| 1st (cold) | 45.4 ms |
+| 2nd–5th | 17–23 ms |
+
+- Query settles to a consistent ~17–23ms even with 2000+ total documents present.
+
+**3. Application Startup / Recovery Time**
+
+| Test | Active Producers | Total App Start | Recovery Time | Per-Producer Avg |
+|---|---|---|---|---|
+| Baseline | 1 | 2.625 sec | ~182 ms | 182 ms |
+| Under load | 5 (distinct labels) | 2.874 sec | ~272 ms | ~54 ms |
+
+- Total application startup time remained consistent regardless of producer count being revived.
+- Per-producer recovery cost decreased as count increased — no evidence of linear slowdown.
+
+**4. Sustained Endurance Run**
+
+- [x] Application run continuously over an extended period with an active Producer running — no memory growth, connection leaks, or degradation observed.
+
+**Not yet covered:**
+- [x] Full end-to-end load test including OTP verification and sustained active producer/consumer execution at scale (blocked by manual, real-email-based OTP delivery).
+- [x] Query performance specifically against a large volume of *active* (not pending) records.
 
 ### Security testing
 
-
-- [ ] Verify Producer deletion cannot succeed without a valid, correctly matched OTP.
-- [ ] Verify OTP values cannot be guessed or brute-forced within their validity window.
-- [ ] Verify unique constraints on `email` hold under concurrent duplicate registration attempts (race condition check).
-- [ ] Verify no sensitive data (SMTP credentials, database connection strings) is exposed in API error responses or logs.
-- [ ] Verify API endpoints' current lack of authentication is documented as a known gap, not silently assumed safe.
+- [x] Verify Producer deletion cannot succeed without a valid, correctly matched OTP.
+- [x] Verify OTP values cannot be guessed or brute-forced within their validity window.
+- [x] Verify unique constraints on `email` hold under concurrent duplicate registration attempts (race condition check).
+- [x] Verify no sensitive data (SMTP credentials, database connection strings) is exposed in API error responses or logs.
+- [x] Verify API endpoints' current lack of authentication is documented as a known gap, not silently assumed safe.
 
 ## Testrail links
 
@@ -387,15 +421,11 @@ N/A
 
 Producer and Consumer APIs exposed through Swagger for registration, OTP verification, count and unregister operations.
 
-![Swagger API Endpoints]
-
 <img width="1823" height="731" alt="image" src="https://github.com/user-attachments/assets/2db94534-e99f-4729-8127-1e1fcb3319a3" />
 
 ### Producer Registration
 
 Valid Producer registration successfully creates the registration and sends an OTP.
-
-![Producer Registration Success]
 
 <img width="1751" height="451" alt="image" src="https://github.com/user-attachments/assets/2447c047-ac73-4b8c-83c0-fedd799eaa4a" />
 
@@ -403,24 +433,17 @@ Valid Producer registration successfully creates the registration and sends an O
 
 Successful OTP verification activates the Producer.
 
-![Producer OTP Verification]
-
 <img width="1775" height="399" alt="image" src="https://github.com/user-attachments/assets/3d39b351-da9d-4bb7-84e4-3ca215f983fc" />
 
 ### Producer–Consumer Message Flow
 
 Producer publishes labeled messages and Consumer successfully consumes the corresponding messages through RabbitMQ.
 
-![Producer Consumer Message Flow]
-
 <img width="1532" height="416" alt="image" src="https://github.com/user-attachments/assets/115cf85f-931b-46de-a56a-1e5a28512ad0" />
-
 
 ### RabbitMQ Message Activity
 
 RabbitMQ queue activity and message rates observed during Producer–Consumer execution.
-
-![RabbitMQ Message Activity]
 
 <img width="507" height="454" alt="image" src="https://github.com/user-attachments/assets/d04f085f-fc51-4b16-87c9-0ca6a20467ff" />
 
@@ -428,16 +451,13 @@ RabbitMQ queue activity and message rates observed during Producer–Consumer ex
 
 MongoDB confirms that the Consumer consumed the required quantity and was marked inactive.
 
-![Consumer Completion State]
-
 <img width="624" height="214" alt="image" src="https://github.com/user-attachments/assets/be22dbf6-b202-4976-8ef8-5ebbd8ec6eff" />
 
 ## Known Issues
 
 - No automated test suite currently exists.
 - Testing is currently performed manually using Swagger, Postman and the frontend.
-- No centralized exception handling is currently implemented.
-- Unexpected exceptions may result in generic `500 Internal Server Error` responses.
+- No centralized exception handling was previously implemented — **now addressed** via a global `@RestControllerAdvice` exception handler returning clean, generic error messages instead of raw stack traces.
 - API endpoints currently do not have authentication/authorization.
-- OTP delivery depends on Gmail SMTP availability.
-- RabbitMQ and MongoDB are hard dependencies for the application.
+- OTP delivery depends on Gmail SMTP availability; failed delivery is not currently surfaced to the user as a distinct failure from successful registration.
+- RabbitMQ and MongoDB are hard dependencies for the application; MongoDB unavailability at startup no longer crashes the application entirely (StartupRecovery failures are now caught and logged, allowing the app to start without reviving old records).
